@@ -3,9 +3,12 @@ class A {
 }
 class B extends A {
     constructor() {
+        const t = 23;
+        t = 234;
         this.a = 1;
         super(); // ACCESS_THIS_BEFORE_SUPER_CALL alarm
     }
+    
 }
 
 new B();
